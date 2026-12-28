@@ -26,7 +26,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm Software Engineering Student<br><br>- 🔭 I’m looking for internship<br>- 📚 I'm currently studying at German-Malaysian Institute</p>
+<p data-importer="text" align="left">I'm Software Engineering Student<br><br>- 📚 I'm currently studying at German-Malaysian Institute<br>- 🔭 I’m looking for internship</p>
 
 ###
 
